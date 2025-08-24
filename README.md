@@ -10,6 +10,7 @@ Este proyecto es un ejemplo de uso de sockets, implementando un chat donde los u
 # Dev
 
 - Instalar dependencias `npm install`
+- Crear el .env tomando como referencia el .env.example `cp .env.example .env`
 - Crear y sincronizar la base de datos `npx prisma db push`
 - Correr proyecto `npm run start:dev`, por defecto en el puerto 3000
 
